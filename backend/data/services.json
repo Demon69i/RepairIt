@@ -1,0 +1,50 @@
+[
+  {
+    "id": "svc-electrician",
+    "name": "Electrician",
+    "nameBn": "ইলেকট্রিশিয়ান",
+    "icon": "⚡",
+    "description": "Wiring, switchboard, fan/light installation, and electrical repairs.",
+    "baseFee": 300
+  },
+  {
+    "id": "svc-plumber",
+    "name": "Plumber",
+    "nameBn": "প্লাম্বার",
+    "icon": "🔧",
+    "description": "Pipe leakage, tap repair, drainage, and bathroom fittings.",
+    "baseFee": 350
+  },
+  {
+    "id": "svc-ac",
+    "name": "AC Service",
+    "nameBn": "এসি সার্ভিসিং",
+    "icon": "❄️",
+    "description": "AC installation, gas refill, cleaning, and repair.",
+    "baseFee": 800
+  },
+  {
+    "id": "svc-carpenter",
+    "name": "Carpenter",
+    "nameBn": "কাঠমিস্ত্রি",
+    "icon": "🪚",
+    "description": "Furniture repair, door/window fitting, and custom woodwork.",
+    "baseFee": 400
+  },
+  {
+    "id": "svc-painter",
+    "name": "Painter",
+    "nameBn": "রংমিস্ত্রি",
+    "icon": "🎨",
+    "description": "Interior and exterior wall painting services.",
+    "baseFee": 500
+  },
+  {
+    "id": "svc-appliance",
+    "name": "Appliance Repair",
+    "nameBn": "যন্ত্রপাতি মেরামত",
+    "icon": "🔌",
+    "description": "Fridge, washing machine, microwave, and other appliance repairs.",
+    "baseFee": 450
+  }
+]

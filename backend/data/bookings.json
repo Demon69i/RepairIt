@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bacf1262-9765-4c0e-be59-5f88ba530d2a",
+    "customerId": "2aed917b-fd1f-4194-a3f7-86e88819214c",
+    "technicianId": "60d36a09-c81d-4da4-b4f1-361ddb6adef8",
+    "serviceId": "svc-ac",
+    "date": "2026-07-23",
+    "timeSlot": "9:00 AM - 11:00 AM",
+    "address": "DSC, Ashulia, Savar",
+    "problemDescription": "AC not cold the room",
+    "estimatedCost": 800,
+    "status": "Completed",
+    "createdAt": "2026-07-19T10:56:37.413Z",
+    "updatedAt": "2026-07-19T10:57:38.458Z",
+    "statusHistory": [
+      {
+        "status": "Requested",
+        "at": "2026-07-19T10:56:37.413Z"
+      },
+      {
+        "status": "Accepted",
+        "at": "2026-07-19T10:57:05.877Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-07-19T10:57:15.150Z"
+      },
+      {
+        "status": "Completed",
+        "at": "2026-07-19T10:57:38.458Z"
+      }
+    ],
+    "pricing": {
+      "visitCharge": 200,
+      "laborCharge": 0,
+      "partsCost": 450,
+      "finalCost": 650
+    }
+  }
+]

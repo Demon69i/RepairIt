@@ -1,0 +1,44 @@
+[
+  {
+    "id": "admin-0001",
+    "name": "Admin",
+    "email": "admin@gmail.com",
+    "password": "$2a$10$95wfF2QJVJI17h.7D3g4sOVw2sLhA2pXwIwJ/CC1W0.761FAehvAC",
+    "role": "admin",
+    "phone": "01700000000",
+    "address": "Dhaka, Bangladesh",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "technicianProfile": null
+  },
+  {
+    "id": "2aed917b-fd1f-4194-a3f7-86e88819214c",
+    "name": "Imtiaz Emon",
+    "email": "emon@gmail.com",
+    "password": "$2a$10$2fXkBwyuWNd316SNeHlRD.b4VfWBXg54dpJfwue6X7WqKVL8o7J1y",
+    "role": "customer",
+    "phone": "01816986374",
+    "address": "Daffodil International University",
+    "createdAt": "2026-07-19T10:51:34.011Z",
+    "technicianProfile": null
+  },
+  {
+    "id": "60d36a09-c81d-4da4-b4f1-361ddb6adef8",
+    "name": "Imtiaz Mahmud",
+    "email": "imtiaz@gmail.com",
+    "password": "$2a$10$7bLhiDONAsb1eO6hGwwvDOQ/LnJf0MB7ORKc/PjIxs64jSsf/AoUW",
+    "role": "technician",
+    "phone": "01816986374",
+    "address": "Khagan-Bazar, Ashulia, Savar",
+    "createdAt": "2026-07-19T10:53:17.628Z",
+    "technicianProfile": {
+      "category": "svc-ac",
+      "skills": "AC Installation, AC Repair, AC Maintenance, Gas Refilling, Cooling System Troubleshooting, Compressor Repair, Duct Cleaning, Electrical Diagnostics, Preventive Maintenance, HVAC Systems, Refrigerant Handling, Customer Service",
+      "experience": "3",
+      "verified": true,
+      "verificationDoc": null,
+      "rating": 0,
+      "totalReviews": 0,
+      "completedJobs": 1
+    }
+  }
+]

@@ -66,7 +66,11 @@ Frontend runs at **http://localhost:5173** and proxies all `/api/*` calls to the
 
 A seeded admin account is ready to use:
 
+<<<<<<< HEAD
 - **Email:** `admin@gmail.com`
+=======
+- **Email:** `admin@repairit.com`
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
 - **Password:** `admin123`
 
 Or register as a new **customer** or **technician** from the app.

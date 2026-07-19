@@ -2,7 +2,11 @@
   {
     "id": "admin-0001",
     "name": "Admin",
+<<<<<<< HEAD
     "email": "admin@gmail.com",
+=======
+    "email": "admin@repairit.com",
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
     "password": "$2a$10$95wfF2QJVJI17h.7D3g4sOVw2sLhA2pXwIwJ/CC1W0.761FAehvAC",
     "role": "admin",
     "phone": "01700000000",
@@ -11,6 +15,7 @@
     "technicianProfile": null
   },
   {
+<<<<<<< HEAD
     "id": "2aed917b-fd1f-4194-a3f7-86e88819214c",
     "name": "Imtiaz Emon",
     "email": "emon@gmail.com",
@@ -42,3 +47,36 @@
     }
   }
 ]
+=======
+    "id": "8b83b534-d083-45b1-938a-fe6bad051f40",
+    "name": "Imtiaz Emon",
+    "email": "emon@gmail.com",
+    "password": "$2a$10$/cdCz/zmHZ1uEVxbVV/.L.4Tq/QTpg/WrFlnWPGXScleTd/Ir9cnW",
+    "role": "customer",
+    "phone": "01816986374",
+    "address": "Daffodil International University",
+    "createdAt": "2026-07-18T19:22:29.096Z",
+    "technicianProfile": null
+  },
+  {
+    "id": "3318e973-8305-456f-bd7f-729d3a3ba62a",
+    "name": "Imtiaz",
+    "email": "imtiaz@gmail.com",
+    "password": "$2a$10$Ip1fPej1q4mmqwjTn7Emx.Azo/rYzqUcADpri0GAmHJXR3ZUEhjpC",
+    "role": "technician",
+    "phone": "01816986374",
+    "address": "Diabari , Uttara",
+    "createdAt": "2026-07-18T19:25:11.714Z",
+    "technicianProfile": {
+      "category": "svc-electrician",
+      "skills": "",
+      "experience": "3",
+      "verified": true,
+      "verificationDoc": null,
+      "rating": 4,
+      "totalReviews": 1,
+      "completedJobs": 1
+    }
+  }
+]
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0

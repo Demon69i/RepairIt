@@ -1,1 +1,15 @@
+<<<<<<< HEAD
 []
+=======
+[
+  {
+    "id": "33ffe5ba-b5a9-4127-8e7b-2b58a5cd0ff7",
+    "bookingId": "27f1469e-a694-4bf8-9d1a-d8fafb0066cb",
+    "customerId": "8b83b534-d083-45b1-938a-fe6bad051f40",
+    "technicianId": "3318e973-8305-456f-bd7f-729d3a3ba62a",
+    "rating": 4,
+    "comment": "",
+    "createdAt": "2026-07-18T19:29:35.166Z"
+  }
+]
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0

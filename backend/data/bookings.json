@@ -1,5 +1,6 @@
 [
   {
+<<<<<<< HEAD
     "id": "bacf1262-9765-4c0e-be59-5f88ba530d2a",
     "customerId": "2aed917b-fd1f-4194-a3f7-86e88819214c",
     "technicianId": "60d36a09-c81d-4da4-b4f1-361ddb6adef8",
@@ -36,5 +37,37 @@
       "partsCost": 450,
       "finalCost": 650
     }
+=======
+    "id": "27f1469e-a694-4bf8-9d1a-d8fafb0066cb",
+    "customerId": "8b83b534-d083-45b1-938a-fe6bad051f40",
+    "technicianId": "3318e973-8305-456f-bd7f-729d3a3ba62a",
+    "serviceId": "svc-electrician",
+    "date": "2026-07-22",
+    "timeSlot": "11:00 AM - 1:00 PM",
+    "address": "DIU, Ashulia , Savar",
+    "problemDescription": "Electric Short_Circute",
+    "estimatedCost": 300,
+    "status": "Completed",
+    "createdAt": "2026-07-18T19:27:51.232Z",
+    "updatedAt": "2026-07-18T19:29:04.677Z",
+    "statusHistory": [
+      {
+        "status": "Requested",
+        "at": "2026-07-18T19:27:51.232Z"
+      },
+      {
+        "status": "Accepted",
+        "at": "2026-07-18T19:28:55.647Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-07-18T19:29:00.566Z"
+      },
+      {
+        "status": "Completed",
+        "at": "2026-07-18T19:29:04.677Z"
+      }
+    ]
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
   }
 ]

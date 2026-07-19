@@ -1,6 +1,9 @@
 import React, { useState } from 'react';
 import api from '../api';
+<<<<<<< HEAD
 import FinalizePricingModal from './FinalizePricingModal.jsx';
+=======
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
 
 const NEXT_STATUS = {
   Requested: 'Accepted',
@@ -10,11 +13,15 @@ const NEXT_STATUS = {
 
 export default function BookingTicket({ booking, role, onUpdated, onReview }) {
   const [busy, setBusy] = useState(false);
+<<<<<<< HEAD
   const [showPricing, setShowPricing] = useState(false);
+=======
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
 
   const advance = async () => {
     const next = NEXT_STATUS[booking.status];
     if (!next) return;
+<<<<<<< HEAD
 
     // Completing a job requires finalizing pricing first — open modal instead of calling the API directly
     if (next === 'Completed') {
@@ -22,6 +29,8 @@ export default function BookingTicket({ booking, role, onUpdated, onReview }) {
       return;
     }
 
+=======
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
     setBusy(true);
     try {
       await api.put(`/bookings/${booking.id}/status`, { status: next });
@@ -76,6 +85,7 @@ export default function BookingTicket({ booking, role, onUpdated, onReview }) {
           {role !== 'technician' && booking.technicianName && (
             <span>🔧 {booking.technicianName} ({booking.technicianPhone})</span>
           )}
+<<<<<<< HEAD
           {booking.pricing ? (
             <span>৳ Final: {booking.pricing.finalCost}</span>
           ) : (
@@ -89,6 +99,10 @@ export default function BookingTicket({ booking, role, onUpdated, onReview }) {
             <span>Parts ৳{booking.pricing.partsCost}</span>
           </div>
         )}
+=======
+          <span>৳ Est. {booking.estimatedCost}</span>
+        </div>
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
         {booking.problemDescription && (
           <div className="ticket-meta" style={{ marginTop: 4 }}>
             <span>"{booking.problemDescription}"</span>
@@ -103,7 +117,11 @@ export default function BookingTicket({ booking, role, onUpdated, onReview }) {
         )}
         {role === 'technician' && !isOpenRequest && NEXT_STATUS[booking.status] && (
           <button className="btn btn-primary" disabled={busy} onClick={advance}>
+<<<<<<< HEAD
             {NEXT_STATUS[booking.status] === 'Completed' ? 'Finalize & complete' : `Mark ${NEXT_STATUS[booking.status]}`}
+=======
+            Mark {NEXT_STATUS[booking.status]}
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
           </button>
         )}
         {role === 'customer' && ['Requested', 'Accepted'].includes(booking.status) && (
@@ -117,6 +135,7 @@ export default function BookingTicket({ booking, role, onUpdated, onReview }) {
           </button>
         )}
       </div>
+<<<<<<< HEAD
 
       {showPricing && (
         <FinalizePricingModal
@@ -128,6 +147,8 @@ export default function BookingTicket({ booking, role, onUpdated, onReview }) {
           }}
         />
       )}
+=======
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
     </div>
   );
 }

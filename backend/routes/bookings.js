@@ -105,7 +105,11 @@ router.get('/:id', authenticate, (req, res) => {
 // PUT /api/bookings/:id/status - update booking status (technician accepts/progresses, customer cancels)
 router.put('/:id/status', authenticate, async (req, res) => {
   try {
+<<<<<<< HEAD
     const { status, visitCharge, laborCharge, partsCost } = req.body;
+=======
+    const { status } = req.body;
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
     if (!VALID_STATUSES.includes(status)) {
       return res.status(400).json({ message: 'Invalid status value.' });
     }
@@ -127,6 +131,7 @@ router.put('/:id/status', authenticate, async (req, res) => {
       return res.status(403).json({ message: 'Customers can only cancel a booking.' });
     }
 
+<<<<<<< HEAD
     // Completing a job requires the technician to finalize a pricing breakdown first
     let pricing = null;
     if (status === 'Completed') {
@@ -149,6 +154,8 @@ router.put('/:id/status', authenticate, async (req, res) => {
       };
     }
 
+=======
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
     let updatedBooking = null;
     await updateData('bookings', (all) =>
       all.map((b) => {
@@ -157,7 +164,10 @@ router.put('/:id/status', authenticate, async (req, res) => {
           ...b,
           status,
           technicianId: isUnassignedTechAccepting ? req.user.id : b.technicianId,
+<<<<<<< HEAD
           pricing: pricing || b.pricing || null,
+=======
+>>>>>>> 240b436ea9a0e972798b792f60f0cc163a93f1e0
           updatedAt: new Date().toISOString(),
           statusHistory: [...b.statusHistory, { status, at: new Date().toISOString() }]
         };

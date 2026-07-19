@@ -66,7 +66,7 @@ Frontend runs at **http://localhost:5173** and proxies all `/api/*` calls to the
 
 A seeded admin account is ready to use:
 
-<<<<<<< HEAD
+
 - **Email:** `admin@gmail.com`
 - **Password:** `admin123`
 
